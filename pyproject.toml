@@ -36,6 +36,7 @@ pytest-html = "*"
 matplotlib-base = "*"
 pytest-xdist = "*"
 h5py = "*"
+python-pptx = "*"
 
 [tool.pixi.environments]
 default = { features = ['sys', 'sub', 'dev'], solve-group = "default" }
